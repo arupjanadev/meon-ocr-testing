@@ -1,0 +1,1 @@
+This repository is created to store the testing code for Meon OCR related APIs.
